@@ -1,1 +1,0 @@
-Actualizaciones sobre el proyecto y tareas que se vayan realizando
