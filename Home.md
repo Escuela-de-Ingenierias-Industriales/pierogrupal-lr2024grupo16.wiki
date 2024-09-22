@@ -1,1 +1,1 @@
-Welcome to the pierogrupal-lr2024grupo16 wiki!
+Actualizaciones del proyecto y tareas que se vayan realizando.
