@@ -1,1 +1,1 @@
-Welcome to the pierogrupal-lr2024grupo16 wiki!
+Desarrollo y documentación del proceso por parte del grupo 16 en la programación y montaje del Piero.
