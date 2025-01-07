@@ -2,7 +2,7 @@
 
 ¡Bienvenido a la wiki de Laboratorio de Robótica de Alberto Camacho Torres! Este espacio está diseñado para guiarte paso a paso en la construcción, montaje y programación de un robot móvil basado en Arduino y Simulink llamado PIERO. 
 
-![1736194995365](https://github.com/user-attachments/assets/3d11290c-1c07-4970-bc6a-03d51b05a548)
+![image](https://github.com/user-attachments/assets/d5641590-8b9f-41ba-a8ac-5d7f1018bd1b)
 
 ---
 
@@ -53,5 +53,3 @@ Este proyecto utiliza herramientas y tecnologías accesibles y ampliamente conoc
 ---
 
 # ¡GRACIAS!
-
-![image](https://github.com/user-attachments/assets/2bf6c4b8-567c-48b7-8b1c-199e7667421d)
