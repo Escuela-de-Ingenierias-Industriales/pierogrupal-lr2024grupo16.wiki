@@ -54,3 +54,4 @@ Este proyecto utiliza herramientas y tecnologías accesibles y ampliamente conoc
 
 # ¡GRACIAS!
 
+![image](https://github.com/user-attachments/assets/2bf6c4b8-567c-48b7-8b1c-199e7667421d)
