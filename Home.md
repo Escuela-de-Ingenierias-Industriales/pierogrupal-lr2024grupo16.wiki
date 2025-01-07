@@ -1,6 +1,6 @@
 # **Documentación del Proyecto: Robot Móvil Casero**
 
-¡Bienvenido a la wiki de Laboratorio de Robótica de Alberto Camacho Torres! Este espacio está diseñado para guiarte paso a paso en la construcción, montaje y programación de un robot móvil basado en Arduino y Simulink llamado PIERO. 
+¡Bienvenido a la wiki de Laboratorio de Robótica del grupo 16! Este espacio está diseñado para guiarte paso a paso en la construcción, montaje y programación de un robot móvil basado en Arduino y Simulink llamado PIERO. 
 
 ![image](https://github.com/user-attachments/assets/d5641590-8b9f-41ba-a8ac-5d7f1018bd1b)
 
